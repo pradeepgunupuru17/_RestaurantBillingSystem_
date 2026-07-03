@@ -1,0 +1,21 @@
+# Ignore compiled class files
+*.class
+
+# Ignore bin folder (compiled output)
+bin/
+
+# Ignore logs
+*.log
+
+# Ignore Eclipse project files
+.project
+.classpath
+.settings/
+
+# Ignore IntelliJ IDEA files
+.idea/
+*.iml
+
+# Ignore system files
+.DS_Store
+Thumbs.db
